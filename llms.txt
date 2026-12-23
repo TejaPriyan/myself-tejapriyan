@@ -1,0 +1,14 @@
+# Myself Teja Priyan — Glass-Tech Sanctuary
+
+> Interactive 3D digital sanctuary and creative playground by Teja Priyan featuring Three.js visuals, AI image generation, real-time Socket.IO multiplayer mini-games, interactive canvases, and the Ami companion.
+
+## Live URLs
+- [Glass-Tech Sanctuary](https://tejapriyan.github.io/myself-tejapriyan/)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/myself-tejapriyan)
+
+## Highlights
+- 3D WebGL portfolio sanctuary combining engineering, AI art, and interactive browser games
+- Express + Socket.IO real-time backend with offline-ready PWA shell
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)
